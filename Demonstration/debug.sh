@@ -117,3 +117,7 @@ echo "RobotArm motor_relax command sent."
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 # Restart mapper service when the 3d printer isnt available
 sudo systemctl restart dream-printer-mapper.service
+
+# Then inspect its status and recent logs:
+sudo systemctl status dream-printer-mapper.service --no-pager
+sudo journalctl -u dream-printer-mapper.service -n 50 --no-pager
