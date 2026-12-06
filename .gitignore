@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+__MACOSX/
+.DS_Store
+lifecycle/experiments/config.json
+lifecycle/experiments/config-*.json
+*.env
+octoprint-secret.yaml

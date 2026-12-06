@@ -11,6 +11,39 @@ This repo is dedicated to:
 * Extending the architecture with Kubernetes and KubeEdge to support cloud-edge orchestration across standard cluster nodes and remote edge gateways.
 * Supporting SDN-based edge networking using ONOS and Open vSwitch (OVS), with KubeEdge-enabled edge expansion for device-side integration and future sensor-driven telemetry workflows.
 
+## Dependable command execution (IoT-J manuscript)
+
+The folder `lifecycle/` holds the code, experiment harness, analysis and trial records of the
+manuscript "From Twin State to Physical Action: Dependable Command Execution for Cloud-Edge
+Manufacturing-as-a-Service (MaaS)" (H. B. Tsegaye et al., submitted to the IEEE Internet of
+Things Journal). The tag `iotj-2026-submission` marks the version described in the paper.
+
+| Paper | Repository |
+| --- | --- |
+| M1-M4, printer edge (Algorithm 1) | `lifecycle/dreamprinter/` (KubeEdge mapper, Go) |
+| M1-M4, robot edge | `lifecycle/dreamdevice/` (mapper, Go) and `lifecycle/robot-adapter/` |
+| M5 reconciliation (Algorithm 2), Job Manager | `lifecycle/job_manager/` |
+| Variants B0, Full, NoExpiry | one configuration switch, see `lifecycle/DEPLOY.md` |
+| Experiments E1-E5, harness and fault injection | `lifecycle/experiments/` |
+| Trial records and run log | `lifecycle/experiments/data/` (see `lifecycle/experiments/DATA.md`) |
+| Figures | `lifecycle/paper-figures/` |
+
+To reproduce the tables of Section VIII:
+
+```
+cd lifecycle/experiments
+./analysis.py data/
+```
+
+The other top-level folders hold the wider DREAM MaaS testbed (SDN controller, SLA Intelligence,
+policy, web order app, monitoring). The lifecycle versions of the Job Manager and the robot
+adapter in `lifecycle/` are the ones used for the paper. The trials used twin freshness limits of
+75 s (printer) and 25 s (robot) instead of the 30 s default in `SLA_intelligence/`; Table IX of the
+paper lists every parameter.
+
+This work is funded by the Research Center for Distributed Resilient and Emergent-Intelligence-Based
+Additive Manufacturing (DREAM) under NSF E-RISE RII Award OIA-2417062.
+
 ## Current deployment status
 
 The current testbed has been successfully deployed with the following nodes:

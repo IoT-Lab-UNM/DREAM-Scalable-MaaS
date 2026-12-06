@@ -1,0 +1,22 @@
+block 20261119T024637Z-E3-b0-printer-after_restart-rewrite: per dispatched trial, seconds
+act_end-disp = edge action end minus JM COMMAND_DISPATCHED; restart-act_end = harness mapper-restart injection minus action end;
+report-act_end = first JM event after dispatch (COMMAND_ACKNOWLEDGED or ACK_TIMEOUT) minus action end. Source: data/ trial records.
+trial  1 COMPLETED 557cdd66 act_end-disp= 0.25 restart-act_end= 0.76 report-act_end= 45.71 first=COMMAND_ACKNOWLEDGED
+trial  2 COMPLETED b0ebc2a8 act_end-disp= 0.20 restart-act_end= 0.81 report-act_end= 44.21 first=COMMAND_ACKNOWLEDGED
+trial  3 FAILED    1077d495 act_end-disp= 0.28 restart-act_end= 0.73 report-act_end= 61.20 first=ACK_TIMEOUT
+trial  4 COMPLETED 1e484a67 act_end-disp= 0.30 restart-act_end= 0.71 report-act_end= 29.35 first=COMMAND_ACKNOWLEDGED
+trial  5 COMPLETED 4b60d661 act_end-disp= 0.28 restart-act_end= 0.73 report-act_end= 30.22 first=COMMAND_ACKNOWLEDGED
+trial  6 COMPLETED bdfb93f5 act_end-disp= 0.24 restart-act_end= 0.77 report-act_end= 30.78 first=COMMAND_ACKNOWLEDGED
+trial  8 COMPLETED 0af37905 act_end-disp= 0.24 restart-act_end= 0.77 report-act_end= 45.19 first=COMMAND_ACKNOWLEDGED
+trial  9 COMPLETED 47908b21 act_end-disp= 0.46 restart-act_end= 0.55 report-act_end= 45.25 first=COMMAND_ACKNOWLEDGED
+trial 10 COMPLETED c6331ef3 act_end-disp= 0.22 restart-act_end= 0.79 report-act_end= 29.95 first=COMMAND_ACKNOWLEDGED
+trial 11 COMPLETED 6affd339 act_end-disp= 0.24 restart-act_end= 0.79 report-act_end= 43.97 first=COMMAND_ACKNOWLEDGED
+trial 12 COMPLETED a1ff6897 act_end-disp= 0.23 restart-act_end= 0.78 report-act_end= 28.93 first=COMMAND_ACKNOWLEDGED
+trial 13 COMPLETED 16ad720c act_end-disp= 0.22 restart-act_end= 0.79 report-act_end= 44.10 first=COMMAND_ACKNOWLEDGED
+trial 14 COMPLETED f26f8714 act_end-disp= 0.22 restart-act_end= 0.79 report-act_end= 44.88 first=COMMAND_ACKNOWLEDGED
+trial 15 COMPLETED e1fc7ce3 act_end-disp= 0.29 restart-act_end= 0.72 report-act_end= 44.30 first=COMMAND_ACKNOWLEDGED
+trial 16 COMPLETED 609e7574 act_end-disp= 0.45 restart-act_end= 0.56 report-act_end= 29.03 first=COMMAND_ACKNOWLEDGED
+trial 17 COMPLETED 6ec3b147 act_end-disp= 0.21 restart-act_end= 0.80 report-act_end= 29.99 first=COMMAND_ACKNOWLEDGED
+trial 18 COMPLETED 01039354 act_end-disp= 0.24 restart-act_end= 0.77 report-act_end= 59.12 first=COMMAND_ACKNOWLEDGED
+trial 19 COMPLETED 7aa3b4bf act_end-disp= 0.26 restart-act_end= 0.75 report-act_end= 44.51 first=COMMAND_ACKNOWLEDGED
+trial 20 COMPLETED 37cec876 act_end-disp= 0.28 restart-act_end= 0.73 report-act_end= 29.92 first=COMMAND_ACKNOWLEDGED

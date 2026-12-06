@@ -1,0 +1,26 @@
+{
+  "job_manager_url": "http://10.12.10.124:30080",
+  "device_namespace": "default",
+  "output_dir": "./data",
+  "hosts": {
+    "cloudnode": {"ssh": "local-or-user@10.12.10.124", "role": "cloud"},
+    "masternode": {"ssh": "local", "role": "control"},
+    "printer": {"ssh": "secnet@10.12.10.78", "role": "edge", "device_id": "ender3-printer-01"},
+    "robot": {"ssh": "edge@10.12.11.228", "role": "edge", "device_id": "freenove-arm-01"}
+  },
+  "remote_fault_script": "~/dream-experiments/faults/edge-fault.sh",
+  "remote_clock_script": "~/dream-experiments/faults/clock.sh",
+  "printer_actions_log": "/var/lib/dream/printer-mapper/actions.jsonl",
+  "robot_adapter_db": "/var/lib/dream/robot-adapter/commands.db",
+  "printer_mapper_service": "dream-printer-mapper",
+  "robot_mapper_service": "dream-device-mapper",
+  "robot_adapter_selector": "app=robot-adapter",
+  "robot_adapter_namespace": "kubeedge",
+  "robot_command_topic": "dream/v1/sites/unm-lab/devices/freenove-arm-01/commands",
+  "eligibility_timeout_s": 90,
+  "terminal_timeout_s": 240,
+  "fault_terminal_timeout_s": 720,
+  "post_partition_settle_s": 60,
+  "pause_between_trials_s": 5,
+  "robot_settle_s": 4
+}
