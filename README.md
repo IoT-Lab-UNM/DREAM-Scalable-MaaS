@@ -81,9 +81,9 @@ Follow the README in this directory:
 <!-- ![local cloud-edge network](figs/fig_testbed_photo.png) -->
 
 ---
-<img src="figs/cluster.png" width="600" alt="Participating nodes from k8s masternode">
-<!-- ![Cluster with participating nodes](figs/cluster.png) -->
+<img src="figs/microservices_cluster.png" width="600" alt="Participating nodes from k8s masternode">
+<!-- ![Cluster with participating nodes](figs/microservices_cluster.png) -->
 
 ---
-<img src="figs/pods.png" width="600" alt="Distributed pod sceheduling in the cluster">
-<!-- ![Scheduled pod in the cluster](figs/pods.png) -->
+<img src="figs/monitoring.png" width="600" alt="Distributed pod sceheduling in the cluster">
+<!-- ![Scheduled pod in the cluster](figs/monitoring.png) -->
