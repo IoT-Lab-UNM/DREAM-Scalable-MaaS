@@ -6,7 +6,8 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.patches import FancyArrowPatch, FancyBboxPatch
 
-OUT = sys.argv[1]
+OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.expanduser("~/fig_out")
+os.makedirs(OUT, exist_ok=True)
 matplotlib.rcParams.update({"font.family": "DejaVu Sans", "font.size": 6, "ps.fonttype": 42, "pdf.fonttype": 42})
 INK, MUTED, FULL, B0 = "#222222", "#777777", "#2a78d6", "#eb6834"
 LANES = ["Job\nManager", "Cloud twin\n(CloudCore)", "Edge twin\n(EdgeCore)", "Mapper", "Robot\nadapter", "Arm\ncontroller"]

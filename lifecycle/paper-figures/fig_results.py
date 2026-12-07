@@ -33,7 +33,10 @@ def block_rows(prefixes):
 
 def save(fig, name):
     for ext in ("eps", "pdf"):
-        fig.savefig(os.path.join(OUT, f"{name}.{ext}"), bbox_inches="tight", pad_inches=0.02,
+        extra = [t for a in fig.axes for t in (a.xaxis.label, a.yaxis.label, a.title) if t.get_text()]
+        extra += list(fig.legends) + [t for a in fig.axes for t in a.texts]
+        fig.savefig(os.path.join(OUT, f"{name}.{ext}"), bbox_inches="tight", pad_inches=0.04,
+                    bbox_extra_artists=extra,
                     metadata={"Creator": None, "Producer": None, "CreationDate": None} if ext == "pdf" else None)
     plt.close(fig)
 
