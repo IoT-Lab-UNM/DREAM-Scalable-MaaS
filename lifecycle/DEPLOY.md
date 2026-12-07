@@ -1,4 +1,4 @@
-# DREAM IoT-J lifecycle changes: build and deploy (Nov 16)
+# DREAM IoT-J lifecycle changes: build and deploy
 
 Everything is behind one switch, `DREAM_VARIANT`, so B0 (the current system) still
 runs from the same images. Default is `b0`: deploying these images without setting
@@ -286,5 +286,3 @@ were rerun with this version.
 [Time]
 NTP=91.189.91.157
 ```
-
-Fixing the Pi's DNS is the proper long-term solution.
