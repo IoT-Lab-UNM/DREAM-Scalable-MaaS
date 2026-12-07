@@ -7,7 +7,15 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import matplotlib.dates as mdates
 
-DATA, TELE, OUT = sys.argv[1], sys.argv[2], sys.argv[3]
+HERE = os.path.dirname(os.path.abspath(__file__))
+if len(sys.argv) == 4:
+    DATA, TELE, OUT = sys.argv[1], sys.argv[2], sys.argv[3]
+else:
+    DATA = os.path.join(HERE, "..", "experiments", "data")
+    TELE = os.path.join(HERE, "..", "experiments", "evidence", "e2-loss20-telemetry-20261119.txt")
+    OUT = os.path.expanduser("~/fig_out")
+os.makedirs(OUT, exist_ok=True)
+
 matplotlib.rcParams.update({
     "font.family": "DejaVu Sans", "font.size": 7, "axes.titlesize": 7, "axes.labelsize": 7,
     "xtick.labelsize": 6.5, "ytick.labelsize": 6.5, "legend.fontsize": 6.5,
